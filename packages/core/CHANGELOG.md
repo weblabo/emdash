@@ -1,5 +1,18 @@
 # emdash
 
+## 1.8.1
+
+### Patch Changes
+
+- [#5491](https://github.com/emdash-cms/emdash/pull/5491) [`1f93537`](https://github.com/emdash-cms/emdash/commit/1f93537a4653c8635fb47eebddd318be382d3f30) Thanks [@emdash-autofix](https://github.com/apps/emdash-autofix)! - Fixes external-auth sites returning `400 NOT_SUPPORTED` for their own provider's public login, callback, and sync routes when the auth provider ID matches the external auth type. Other providers' sign-in routes and built-in OAuth sign-in routes remain blocked.
+
+- [#5543](https://github.com/emdash-cms/emdash/pull/5543) [`848dba2`](https://github.com/emdash-cms/emdash/commit/848dba29be8f50322f371062ba0f73ab927e30a5) Thanks [@swissky](https://github.com/swissky)! - Fixes image optimization, route-cache tagging, and `publicUrl` rewriting for media stored under nested storage keys (keys containing `/`, such as S3 folder prefixes). Previously, nested keys were skipped by the image components, returned `404` from `/_image`, and bypassed media route caching.
+- Updated dependencies [[`28feed5`](https://github.com/emdash-cms/emdash/commit/28feed59be41159f2c9f6bc725e2ebee8f2ed83c), [`62ff818`](https://github.com/emdash-cms/emdash/commit/62ff81824cd237790340314d0c21c46b2821790e), [`da961b6`](https://github.com/emdash-cms/emdash/commit/da961b6cb2e811e850bfaeb1ea59f314c14db186), [`c69b2d7`](https://github.com/emdash-cms/emdash/commit/c69b2d70617678a28b2a3ab47c8fafb40b11266c)]:
+  - @emdash-cms/admin@1.8.1
+  - @emdash-cms/auth@1.8.1
+  - @emdash-cms/blocks@1.8.1
+  - @emdash-cms/gutenberg-to-portable-text@1.8.1
+
 <!-- emdash-changelog-archive: ./changelog/1.6.0-to-1.7.0.md -->
 
 ## 1.8.0

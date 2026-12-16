@@ -1,5 +1,11 @@
 # @emdash-cms/plugin-forms
 
+## 0.2.18
+
+### Patch Changes
+
+- [#5563](https://github.com/emdash-cms/emdash/pull/5563) [`3fcc48c`](https://github.com/emdash-cms/emdash/commit/3fcc48cc433bf66a86f2b029336ecf5b452782d7) Thanks [@emdash-autofix](https://github.com/apps/emdash-autofix)! - Fixes inverted, high-contrast status badges and unknown-variant warnings in the Recent Submissions dashboard widget and for archived submissions in the Submissions table and detail panel. These badges now use muted styling, while new submissions keep their success styling.
+
 ## 0.2.17
 
 ### Patch Changes

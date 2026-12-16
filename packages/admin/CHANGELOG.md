@@ -1,5 +1,19 @@
 # @emdash-cms/admin
 
+## 1.8.1
+
+### Patch Changes
+
+- [#5558](https://github.com/emdash-cms/emdash/pull/5558) [`28feed5`](https://github.com/emdash-cms/emdash/commit/28feed59be41159f2c9f6bc725e2ebee8f2ed83c) Thanks [@khoinguyenpham04](https://github.com/khoinguyenpham04)! - Updates the EmDash update banner on the admin dashboard to show the `npx upgrade-emdash@latest` command with a copy button, with links to the new version's release notes and the updating guide.
+
+- [#5524](https://github.com/emdash-cms/emdash/pull/5524) [`62ff818`](https://github.com/emdash-cms/emdash/commit/62ff81824cd237790340314d0c21c46b2821790e) Thanks [@Zahid09987](https://github.com/Zahid09987)! - Updates the Indonesian (`id`) admin catalog to translate the cache settings screen, cache invalidation messages, and admin shell load-failure notices.
+
+- [#5568](https://github.com/emdash-cms/emdash/pull/5568) [`da961b6`](https://github.com/emdash-cms/emdash/commit/da961b6cb2e811e850bfaeb1ea59f314c14db186) Thanks [@emdash-autofix](https://github.com/apps/emdash-autofix)! - Fixes content-list date filters to use browser-local calendar days, matching the dates shown in the list instead of excluding entries near midnight in non-UTC time zones.
+
+- [#5569](https://github.com/emdash-cms/emdash/pull/5569) [`c69b2d7`](https://github.com/emdash-cms/emdash/commit/c69b2d70617678a28b2a3ab47c8fafb40b11266c) Thanks [@emdash-autofix](https://github.com/apps/emdash-autofix)! - Fixes content lists showing datetime fields on a different calendar day from the editor when the browser and site timezones differ. Custom datetime columns and datetime fields used as the Date column now use the site timezone; system timestamps keep their existing display behavior.
+- Updated dependencies []:
+  - @emdash-cms/blocks@1.8.1
+
 ## 1.8.0
 
 ### Minor Changes
